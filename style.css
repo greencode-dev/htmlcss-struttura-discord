@@ -23,11 +23,6 @@ body {
   border: 2px dashed black;
 }
 
-.section {
-  padding: 1em 0;
-  min-height: 200px;
-}
-
 /* HEADER */
 header {
   background: lightblue;
@@ -35,33 +30,34 @@ header {
 }
 
 .header-container {
-  min-width: 50px;
+  min-height: 30px;
+}
+
+.logo,
+.link,
+.login {
+  background: #e1b12c;
+  align-items: center;
 }
 
 .logo {
   justify-content: flex-start;
-}
-.login {
-  justify-content: flex-end;
-}
-
-.logo,
-.login {
-  background: #e1b12c;
   width: 20%;
-  align-items: center;
 }
 
 .link {
-  background: #e1b12c;
-  width: 60%;
-  align-items: center;
   justify-content: center;
+  width: 60%;
+}
+
+.login {
+  justify-content: flex-end;
+  width: 20%;
 }
 
 /* HERO */
 .hero {
-  background: #000080;
+  background: blue;
   margin-top: 1em;
 }
 
@@ -72,6 +68,29 @@ header {
 }
 
 .hero-content {
-  background: #f89cec;
+  background: violet;
   width: 80%;
+}
+
+/* SECTION */
+.section {
+  padding: 1em 0;
+  min-height: 200px;
+}
+.bg-gray {
+  background: lightgray;
+}
+
+.big-column {
+  background: #1f8fff;
+  width: 60%;
+}
+.small-column {
+  background: lightpink;
+  width: 40%;
+}
+
+.single-column {
+  background: green;
+  width: 100%;
 }
