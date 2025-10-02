@@ -94,3 +94,49 @@ header {
   background: green;
   width: 100%;
 }
+
+/* Footer Top */
+.footer-top {
+  background: #23272a;
+  padding: 5px 0 1em 0;
+}
+
+.footer-top-container {
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 0;
+}
+
+.footer-col {
+  min-height: 220px;
+  margin-right: 0;
+}
+
+.footer-col.pink {
+  background: #f89c9c;
+  width: 25%;
+}
+
+.footer-col.cyan {
+  background: #2ecfcf;
+  width: 25%;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  background: #7fffe6;
+  padding: 8px 0;
+}
+
+.footer-bottom-container {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-logo,
+.footer-btn {
+  background: white;
+  color: black;
+  padding: 4px 16px;
+  font-size: 14px;
+}
