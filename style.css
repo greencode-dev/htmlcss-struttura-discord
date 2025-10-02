@@ -1,0 +1,77 @@
+/* CSS GENERICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+}
+
+.container {
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+.flex-box {
+  display: flex;
+}
+
+.dashed {
+  border: 2px dashed black;
+}
+
+.section {
+  padding: 1em 0;
+  min-height: 200px;
+}
+
+/* HEADER */
+header {
+  background: lightblue;
+  padding: 1em 0 5px 0;
+}
+
+.header-container {
+  min-width: 50px;
+}
+
+.logo {
+  justify-content: flex-start;
+}
+.login {
+  justify-content: flex-end;
+}
+
+.logo,
+.login {
+  background: #e1b12c;
+  width: 20%;
+  align-items: center;
+}
+
+.link {
+  background: #e1b12c;
+  width: 60%;
+  align-items: center;
+  justify-content: center;
+}
+
+/* HERO */
+.hero {
+  background: #000080;
+  margin-top: 1em;
+}
+
+.hero-container {
+  min-height: 250px;
+  padding: 1em 0;
+  justify-content: center;
+}
+
+.hero-content {
+  background: #f89cec;
+  width: 80%;
+}
