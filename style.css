@@ -81,16 +81,16 @@ header {
   background: lightgray;
 }
 
-.big-column {
+.big-col {
   background: #1f8fff;
   width: 60%;
 }
-.small-column {
+.small-col {
   background: lightpink;
   width: 40%;
 }
 
-.single-column {
+.single-col {
   background: green;
   width: 100%;
 }
